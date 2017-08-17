@@ -1,4 +1,4 @@
-**-How To Create a New Screen **:
+**How To Create a New Screen :**
 
 **Step 1 :** Create table in postgres sql  database
 
