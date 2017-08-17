@@ -27,10 +27,6 @@ Step 7 : Create routes.js
 
             Go to ->webapp->appfolder->create routes.js file
 
-![sample](sample)
-              
-
-    
 
 
 
