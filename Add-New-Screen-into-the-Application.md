@@ -19,11 +19,11 @@
              Go to ->webapp->appfolder->templates->
                             create html files
 
-Step 6 : Create control.js 
+**Step 6 :** Create control.js 
 
              Go to ->webapp->appfolder->create control.js file
 
-Step 7 : Create routes.js
+**Step 7 :** Create routes.js
 
             Go to ->webapp->appfolder->create routes.js file
 
